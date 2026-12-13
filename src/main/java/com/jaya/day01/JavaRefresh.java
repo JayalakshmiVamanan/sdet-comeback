@@ -28,7 +28,7 @@ public class JavaRefresh {
                 new TestResult("logout", "login", Status.PASSED, 700)
         );
 
-        
+
         /***
          * **E1.** Count the results by status. The result type should be `Map<Status, Long>`.
          * **E2.** Print the pass rate as a percentage with 2 decimals. Then work it out a second way, leaving SKIPPED out of the total.
