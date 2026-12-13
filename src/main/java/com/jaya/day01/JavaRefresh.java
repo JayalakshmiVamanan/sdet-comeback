@@ -92,12 +92,12 @@ public class JavaRefresh {
 
     //* **E6.** Write `static String label(Status s)` using a switch expression. It should return `PASS`, `FAIL` or `SKIP`, with no `default` branch. Print one line per test in the format `[FAIL] checkoutHappyPath (5400 ms)`.
     static String label(Status s){
-         String label = switch (s){
+         String l = switch (s){
              case PASSED -> "PASS";
              case FAILED -> "FAIL";
              case SKIPPED -> "SKIP";
          };
-           return label;
+           return l;
         }
     }
 
