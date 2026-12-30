@@ -1,0 +1,6 @@
+[
+  {"username": "standard_user", "password": "secret_sauce", "expected": "SUCCESS"},
+  {"username": "locked_out_user", "password": "secret_sauce", "expected": "LOCKED"},
+  {"username": "standard_user", "password": "wrong_password", "expected": "INVALID"},
+  {"username": "", "password": "secret_sauce", "expected": "USERNAME_REQUIRED"}
+]
